@@ -5,7 +5,7 @@
 [![GitHub](https://img.shields.io/badge/GitHub-zurisey-181717?style=flat-square&logo=github)](https://github.com/zurisey)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Muhammad%20Ibrahim%20Zuhri-0A66C2?style=flat-square&logo=linkedin)](https://linkedin.com/in/your-linkedin)
 [![Email](https://img.shields.io/badge/Email-ibrahimzuhri26%40gmail.com-334155?style=flat-square&logo=gmail)](mailto:ibrahimzuhri26@gmail.com)
-[![Instagram](https://img.shields.io/badge/Instagram-ibrahimzuhri26%40gmail.com-334155?style=flat-square&logo=instagram)](https://instagram.com/zurykami_)
+[![Instagram](https://img.shields.io/badge/Instagram-@zurykami_-334155?style=flat-square&logo=instagram)](https://instagram.com/zurykami_)
 
 ---
 
