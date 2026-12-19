@@ -13,7 +13,7 @@
 
 Mahasiswa Ilmu Komputer di **Universitas Negeri Semarang (UNNES)** dengan fokus pada pengembangan aplikasi web *full-stack*, operasional *IT support*, dan keamanan sistem. Berpengalaman membangun produk web dari tahap perancangan basis data hingga *deployment*, serta memiliki ketertarikan praktis dalam administrasi Linux, *troubleshooting* jaringan, dan pengujian keamanan aplikasi web.
 
-- **Current Focus:** Pengembangan platform edukasi dan konsultasi berbasis web (**Bimbingin.id**) serta eksplorasi arsitektur *secure web development*.
+- **Current Focus:** Pengembangan platform edukasi dan konsultasi berbasis web serta eksplorasi arsitektur *secure web development*.
 - **Technical Interests:** *Full-Stack Web Engineering*, *System & Network Administration*, *Web Enumeration*, dan *SOC Fundamentals*.
 
 ---
