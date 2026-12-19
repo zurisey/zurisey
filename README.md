@@ -18,15 +18,6 @@ Mahasiswa Ilmu Komputer di **Universitas Negeri Semarang (UNNES)** dengan fokus 
 
 ---
 
-### Selected Projects
-
-| Project | Description | Tech Stack |
-| :--- | :--- | :--- |
-| **[Bimbingin.id](https://www.bimbingin.id)** | Platform layanan bimbingan dan konsultasi daring dengan autentikasi pengguna, manajemen sesi, serta integrasi *payment gateway*. | React, TypeScript, Supabase, PostgreSQL, Midtrans |
-| **[Pet Rescue Platform](https://github.com/zurisey/pet-rescue)** | Aplikasi web untuk pelaporan, pencarian, dan adopsi hewan peliharaan dengan antarmuka responsif dan aksesibilitas tinggi. | Next.js, Tailwind CSS, Vercel |
-
----
-
 ### Technical Skills
 
 - **Languages:** JavaScript (ES6+), TypeScript, SQL, Bash, HTML5, CSS3
