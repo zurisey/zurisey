@@ -4,7 +4,6 @@
 
 [![GitHub](https://img.shields.io/badge/GitHub-zurisey-181717?style=flat-square&logo=github)](https://github.com/zurisey)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Muhammad%20Ibrahim%20Zuhri-0A66C2?style=flat-square&logo=linkedin)](https://linkedin.com/in/your-linkedin)
-[![Portfolio](https://img.shields.io/badge/Portfolio-bimbingin.id-0F172A?style=flat-square)](https://www.bimbingin.id)(https://petrescue.great-site.net)
 [![Email](https://img.shields.io/badge/Email-ibrahimzuhri26%40gmail.com-334155?style=flat-square&logo=gmail)](mailto:ibrahimzuhri26@gmail.com)
 
 ---
