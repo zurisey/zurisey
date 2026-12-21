@@ -23,7 +23,7 @@ Mahasiswa Ilmu Komputer di **Universitas Negeri Semarang (UNNES)** dengan fokus 
 - **Languages:** JavaScript (ES6+), TypeScript, SQL, Bash, HTML5, CSS3
 - **Frameworks & Libraries:** React, Next.js, Node.js, Tailwind CSS
 - **Database & Cloud:** PostgreSQL, Supabase, Vercel, Git & GitHub
-- **Systems & Security:** Linux (Ubuntu / WSL), Windows Administration, Network Troubleshooting, Web Enumeration
+- **Systems & Security:** Linux, Windows Administration, Network Troubleshooting, Web Enumeration
 
 ---
 
